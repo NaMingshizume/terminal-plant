@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "terminal-plant"
+version = "0.1.0"
+description = "A quiet, persistent plant that grows in real time in your terminal."
+readme = "README.md"
+requires-python = ">=3.12"
+license = {text = "MIT"}
+dependencies = []
+
+[project.scripts]
+plant = "plant.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["plant*"]
