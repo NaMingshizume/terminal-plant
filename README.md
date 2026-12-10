@@ -8,6 +8,10 @@
 >
 > It is simply a plant that happens to live in your terminal.
 
+**[下载源码 ZIP](https://github.com/NaMingshizume/terminal-plant/archive/refs/heads/main.zip)** · [第一次运行](#第一次运行) · [命令行](#命令行)
+
+解压后，Windows 用户双击 `Start Plant.cmd` 即可启动。植物从一粒种子开始，关掉终端也会在下次打开时补算生长。输入 `w` 浇水，`l` 看记录，`c` 看树冠。使用 Python 3.12 或更新版本，存档保存在本机。
+
 ## 第一次运行
 
 下载或克隆本仓库。Windows 用户安装 Python 3.12 或更新版本并启用 Python Launcher（`py`），然后双击 **`Start Plant.cmd`**。若项目内已有 `.runtime/`，启动器会使用那份便携运行环境。
